@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     # Core MCP and server dependencies
-    "fastmcp>=2.7.0",
+    "fastmcp>=3.2.0",
     "mcp>=1.9.3",
     "fastapi>=0.115.12",
     "uvicorn>=0.35.0",
@@ -25,7 +25,7 @@ dependencies = [
     "langgraph>=0.4.8",
     "langgraph-checkpoint-sqlite>=3.0.0",
     "langgraph-supervisor>=0.0.18",
-    "anthropic>=0.52.2",
+    "anthropic>=0.87.0",
     "openai>=1.84.0",
     "tiktoken>=0.6.0",
     # Deep research dependencies
@@ -55,7 +55,7 @@ dependencies = [
     "scipy>=1.15.3",
     "pytz>=2024.1",
     # Security (basic cryptography for data security)
-    "cryptography>=42.0.0",
+    "cryptography>=46.0.7",
     # System monitoring (basic)
     "psutil>=6.0.0",
     "sentry-sdk[fastapi]>=2.22.0",
